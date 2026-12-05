@@ -1,0 +1,717 @@
+[
+ {
+  "text": "Ankara'da",
+  "startMs": 0,
+  "endMs": 480
+ },
+ {
+  "text": "küçük",
+  "startMs": 560,
+  "endMs": 880
+ },
+ {
+  "text": "bir",
+  "startMs": 920,
+  "endMs": 960
+ },
+ {
+  "text": "dükkân.",
+  "startMs": 1040,
+  "endMs": 1760
+ },
+ {
+  "text": "Bugün",
+  "startMs": 1840,
+  "endMs": 2160
+ },
+ {
+  "text": "yılda",
+  "startMs": 2240,
+  "endMs": 2640
+ },
+ {
+  "text": "altmış",
+  "startMs": 2720,
+  "endMs": 3040
+ },
+ {
+  "text": "dört",
+  "startMs": 3120,
+  "endMs": 3280
+ },
+ {
+  "text": "milyar",
+  "startMs": 3360,
+  "endMs": 3680
+ },
+ {
+  "text": "dolar",
+  "startMs": 3760,
+  "endMs": 4000
+ },
+ {
+  "text": "gelir.",
+  "startMs": 4080,
+  "endMs": 4760
+ },
+ {
+  "text": "Köklü",
+  "startMs": 5040,
+  "endMs": 5440
+ },
+ {
+  "text": "Aileler:",
+  "startMs": 5520,
+  "endMs": 6280
+ },
+ {
+  "text": "Koç.",
+  "startMs": 6480,
+  "endMs": 7080
+ },
+ {
+  "text": "Bin",
+  "startMs": 7280,
+  "endMs": 7360
+ },
+ {
+  "text": "dokuz",
+  "startMs": 7440,
+  "endMs": 7680
+ },
+ {
+  "text": "yüz",
+  "startMs": 7760,
+  "endMs": 7840
+ },
+ {
+  "text": "yirmi",
+  "startMs": 7920,
+  "endMs": 8120
+ },
+ {
+  "text": "altıda",
+  "startMs": 8160,
+  "endMs": 8640
+ },
+ {
+  "text": "Vehbi",
+  "startMs": 8720,
+  "endMs": 9040
+ },
+ {
+  "text": "Koç,",
+  "startMs": 9120,
+  "endMs": 9520
+ },
+ {
+  "text": "babasının",
+  "startMs": 9600,
+  "endMs": 10080
+ },
+ {
+  "text": "adını",
+  "startMs": 10120,
+  "endMs": 10320
+ },
+ {
+  "text": "taşıyan",
+  "startMs": 10400,
+  "endMs": 10800
+ },
+ {
+  "text": "dükkânı",
+  "startMs": 10880,
+  "endMs": 11200
+ },
+ {
+  "text": "kaydettirdi.",
+  "startMs": 11280,
+  "endMs": 12200
+ },
+ {
+  "text": "Bin",
+  "startMs": 12400,
+  "endMs": 12480
+ },
+ {
+  "text": "dokuz",
+  "startMs": 12560,
+  "endMs": 12800
+ },
+ {
+  "text": "yüz",
+  "startMs": 12880,
+  "endMs": 12987
+ },
+ {
+  "text": "altmış",
+  "startMs": 13040,
+  "endMs": 13280
+ },
+ {
+  "text": "üçte",
+  "startMs": 13360,
+  "endMs": 13680
+ },
+ {
+  "text": "Türkiye'nin",
+  "startMs": 13840,
+  "endMs": 14400
+ },
+ {
+  "text": "ilk",
+  "startMs": 14560,
+  "endMs": 14800
+ },
+ {
+  "text": "holdingi",
+  "startMs": 14880,
+  "endMs": 15280
+ },
+ {
+  "text": "kuruldu.",
+  "startMs": 15360,
+  "endMs": 16080
+ },
+ {
+  "text": "İki",
+  "startMs": 16320,
+  "endMs": 16480
+ },
+ {
+  "text": "bin",
+  "startMs": 16560,
+  "endMs": 16640
+ },
+ {
+  "text": "beşte",
+  "startMs": 16720,
+  "endMs": 17120
+ },
+ {
+  "text": "Tüpraş",
+  "startMs": 17200,
+  "endMs": 17680
+ },
+ {
+  "text": "ihalesi:",
+  "startMs": 17760,
+  "endMs": 18520
+ },
+ {
+  "text": "Koç",
+  "startMs": 18720,
+  "endMs": 18960
+ },
+ {
+  "text": "ve",
+  "startMs": 19040,
+  "endMs": 19120
+ },
+ {
+  "text": "Shell,",
+  "startMs": 19200,
+  "endMs": 19600
+ },
+ {
+  "text": "yüzde",
+  "startMs": 19680,
+  "endMs": 20000
+ },
+ {
+  "text": "elli",
+  "startMs": 20080,
+  "endMs": 20160
+ },
+ {
+  "text": "bir",
+  "startMs": 20240,
+  "endMs": 20320
+ },
+ {
+  "text": "hisse",
+  "startMs": 20400,
+  "endMs": 20720
+ },
+ {
+  "text": "için",
+  "startMs": 20800,
+  "endMs": 21120
+ },
+ {
+  "text": "dört",
+  "startMs": 21280,
+  "endMs": 21440
+ },
+ {
+  "text": "milyar",
+  "startMs": 21600,
+  "endMs": 22000
+ },
+ {
+  "text": "yüz",
+  "startMs": 22080,
+  "endMs": 22160
+ },
+ {
+  "text": "kırk",
+  "startMs": 22320,
+  "endMs": 22480
+ },
+ {
+  "text": "milyon",
+  "startMs": 22560,
+  "endMs": 22800
+ },
+ {
+  "text": "dolar",
+  "startMs": 22880,
+  "endMs": 23200
+ },
+ {
+  "text": "verdi.",
+  "startMs": 23320,
+  "endMs": 23920
+ },
+ {
+  "text": "Rakip",
+  "startMs": 24000,
+  "endMs": 24320
+ },
+ {
+  "text": "ortaklık",
+  "startMs": 24400,
+  "endMs": 24960
+ },
+ {
+  "text": "dört",
+  "startMs": 25120,
+  "endMs": 25280
+ },
+ {
+  "text": "milyar",
+  "startMs": 25360,
+  "endMs": 25760
+ },
+ {
+  "text": "yüz",
+  "startMs": 25840,
+  "endMs": 26000
+ },
+ {
+  "text": "yirmi",
+  "startMs": 26080,
+  "endMs": 26280
+ },
+ {
+  "text": "milyona",
+  "startMs": 26320,
+  "endMs": 26640
+ },
+ {
+  "text": "kadar",
+  "startMs": 26720,
+  "endMs": 26960
+ },
+ {
+  "text": "çıkmıştı.",
+  "startMs": 27040,
+  "endMs": 27600
+ },
+ {
+  "text": "Aile",
+  "startMs": 28160,
+  "endMs": 28560
+ },
+ {
+  "text": "ne",
+  "startMs": 28640,
+  "endMs": 28720
+ },
+ {
+  "text": "kadarına",
+  "startMs": 28800,
+  "endMs": 29200
+ },
+ {
+  "text": "sahip?",
+  "startMs": 29280,
+  "endMs": 30160
+ },
+ {
+  "text": "Aile",
+  "startMs": 30240,
+  "endMs": 30560
+ },
+ {
+  "text": "şirketi",
+  "startMs": 30640,
+  "endMs": 31120
+ },
+ {
+  "text": "Family",
+  "startMs": 31280,
+  "endMs": 31600
+ },
+ {
+  "text": "Danışmanlık,",
+  "startMs": 31680,
+  "endMs": 32480
+ },
+ {
+  "text": "Koç",
+  "startMs": 32560,
+  "endMs": 32800
+ },
+ {
+  "text": "Holding'in",
+  "startMs": 32907,
+  "endMs": 33360
+ },
+ {
+  "text": "yaklaşık",
+  "startMs": 33400,
+  "endMs": 33920
+ },
+ {
+  "text": "yüzde",
+  "startMs": 34000,
+  "endMs": 34320
+ },
+ {
+  "text": "kırk",
+  "startMs": 34360,
+  "endMs": 34480
+ },
+ {
+  "text": "dört",
+  "startMs": 34560,
+  "endMs": 34720
+ },
+ {
+  "text": "payına",
+  "startMs": 34800,
+  "endMs": 35200
+ },
+ {
+  "text": "ve",
+  "startMs": 35360,
+  "endMs": 35440
+ },
+ {
+  "text": "oyların",
+  "startMs": 35600,
+  "endMs": 36080
+ },
+ {
+  "text": "yüzde",
+  "startMs": 36160,
+  "endMs": 36480
+ },
+ {
+  "text": "elli",
+  "startMs": 36560,
+  "endMs": 36640
+ },
+ {
+  "text": "beşinden",
+  "startMs": 36720,
+  "endMs": 37200
+ },
+ {
+  "text": "fazlasına",
+  "startMs": 37280,
+  "endMs": 37760
+ },
+ {
+  "text": "sahip.",
+  "startMs": 37840,
+  "endMs": 38480
+ },
+ {
+  "text": "Forbes'un",
+  "startMs": 38640,
+  "endMs": 39200
+ },
+ {
+  "text": "iki",
+  "startMs": 39280,
+  "endMs": 39360
+ },
+ {
+  "text": "bin",
+  "startMs": 39440,
+  "endMs": 39520
+ },
+ {
+  "text": "yirmi",
+  "startMs": 39600,
+  "endMs": 39800
+ },
+ {
+  "text": "beş",
+  "startMs": 39840,
+  "endMs": 40000
+ },
+ {
+  "text": "listesinde",
+  "startMs": 40080,
+  "endMs": 40800
+ },
+ {
+  "text": "ailenin",
+  "startMs": 40880,
+  "endMs": 41440
+ },
+ {
+  "text": "üç",
+  "startMs": 41520,
+  "endMs": 41640
+ },
+ {
+  "text": "ismi,",
+  "startMs": 41680,
+  "endMs": 42080
+ },
+ {
+  "text": "toplam",
+  "startMs": 42240,
+  "endMs": 42640
+ },
+ {
+  "text": "dokuz",
+  "startMs": 42720,
+  "endMs": 43040
+ },
+ {
+  "text": "milyar",
+  "startMs": 43120,
+  "endMs": 43520
+ },
+ {
+  "text": "yüz",
+  "startMs": 43600,
+  "endMs": 43760
+ },
+ {
+  "text": "milyon",
+  "startMs": 43840,
+  "endMs": 44160
+ },
+ {
+  "text": "dolar",
+  "startMs": 44240,
+  "endMs": 44480
+ },
+ {
+  "text": "servetle",
+  "startMs": 44560,
+  "endMs": 45040
+ },
+ {
+  "text": "yer",
+  "startMs": 45120,
+  "endMs": 45200
+ },
+ {
+  "text": "aldı.",
+  "startMs": 45280,
+  "endMs": 45840
+ },
+ {
+  "text": "Gündemde",
+  "startMs": 46160,
+  "endMs": 46640
+ },
+ {
+  "text": "ne",
+  "startMs": 46720,
+  "endMs": 46880
+ },
+ {
+  "text": "oldu?",
+  "startMs": 46960,
+  "endMs": 47560
+ },
+ {
+  "text": "Ali",
+  "startMs": 47840,
+  "endMs": 48000
+ },
+ {
+  "text": "Koç'un",
+  "startMs": 48040,
+  "endMs": 48400
+ },
+ {
+  "text": "yedi",
+  "startMs": 48480,
+  "endMs": 48640
+ },
+ {
+  "text": "yıllık",
+  "startMs": 48680,
+  "endMs": 48960
+ },
+ {
+  "text": "Fenerbahçe",
+  "startMs": 49040,
+  "endMs": 49600
+ },
+ {
+  "text": "başkanlığı",
+  "startMs": 49680,
+  "endMs": 50320
+ },
+ {
+  "text": "Eylül",
+  "startMs": 50560,
+  "endMs": 50800
+ },
+ {
+  "text": "iki",
+  "startMs": 50960,
+  "endMs": 51040
+ },
+ {
+  "text": "bin",
+  "startMs": 51120,
+  "endMs": 51200
+ },
+ {
+  "text": "yirmi",
+  "startMs": 51280,
+  "endMs": 51480
+ },
+ {
+  "text": "beşte",
+  "startMs": 51520,
+  "endMs": 51920
+ },
+ {
+  "text": "seçimle",
+  "startMs": 52000,
+  "endMs": 52480
+ },
+ {
+  "text": "sona",
+  "startMs": 52600,
+  "endMs": 52800
+ },
+ {
+  "text": "erdi.",
+  "startMs": 52880,
+  "endMs": 53440
+ },
+ {
+  "text": "Aralık",
+  "startMs": 53520,
+  "endMs": 53840
+ },
+ {
+  "text": "iki",
+  "startMs": 53920,
+  "endMs": 54000
+ },
+ {
+  "text": "bin",
+  "startMs": 54080,
+  "endMs": 54160
+ },
+ {
+  "text": "yirmi",
+  "startMs": 54240,
+  "endMs": 54440
+ },
+ {
+  "text": "altıda",
+  "startMs": 54480,
+  "endMs": 54800
+ },
+ {
+  "text": "ise",
+  "startMs": 54960,
+  "endMs": 55120
+ },
+ {
+  "text": "Koç",
+  "startMs": 55280,
+  "endMs": 55520
+ },
+ {
+  "text": "Holding'de",
+  "startMs": 55653,
+  "endMs": 56080
+ },
+ {
+  "text": "CEO",
+  "startMs": 56320,
+  "endMs": 56960
+ },
+ {
+  "text": "değişti:",
+  "startMs": 57040,
+  "endMs": 57760
+ },
+ {
+  "text": "Özgür",
+  "startMs": 57840,
+  "endMs": 58160
+ },
+ {
+  "text": "Burak",
+  "startMs": 58240,
+  "endMs": 58480
+ },
+ {
+  "text": "Akkol",
+  "startMs": 58560,
+  "endMs": 59040
+ },
+ {
+  "text": "vekil",
+  "startMs": 59120,
+  "endMs": 59440
+ },
+ {
+  "text": "olarak",
+  "startMs": 59520,
+  "endMs": 59760
+ },
+ {
+  "text": "göreve",
+  "startMs": 59840,
+  "endMs": 60160
+ },
+ {
+  "text": "geldi.",
+  "startMs": 60200,
+  "endMs": 60880
+ },
+ {
+  "text": "Sıradaki",
+  "startMs": 61200,
+  "endMs": 61600
+ },
+ {
+  "text": "aile",
+  "startMs": 61680,
+  "endMs": 61920
+ },
+ {
+  "text": "hangisi?",
+  "startMs": 62000,
+  "endMs": 62680
+ },
+ {
+  "text": "Yorumlara",
+  "startMs": 62880,
+  "endMs": 63280
+ },
+ {
+  "text": "yaz.",
+  "startMs": 63360,
+  "endMs": 63920
+ }
+]
