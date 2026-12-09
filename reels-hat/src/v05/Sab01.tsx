@@ -14,7 +14,7 @@ const Fast: React.FC<{from: number; to: number; children: React.ReactNode}> = ({
   const b = sec(to);
   if (f < a || f > b) return null;
   const l = f - a;
-  const s = spring({frame: l, fps: FPS, config: {damping: 11, stiffness: 220, mass: 0.7}});
+  const s = spring({frame: l, fps: FPS, config: {damping: 30, stiffness: 260, mass: 0.6}});
   const scale = 1.1 - 0.1 * s;
   const flash = interpolate(l, [0, 5], [0.5, 0], clamp);
   const out = interpolate(f, [b - 2, b], [1, 0], clamp);
@@ -51,7 +51,7 @@ export const Sab01: React.FC = () => {
       <Fast from={4.5} to={6.5}>
         <Stage gap={10}>
           <Label at={4.5} text="PAMUK TÜCCARINDAN HOLDİNGE" size={38} />
-          <Big at={4.5} text="SABANCI" color={C.gold} size={290} />
+          <Big at={4.5} text="SABANCI" color={C.gold} size={215} />
           <Big at={5.0} text="AİLESİ" size={170} />
         </Stage>
       </Fast>
@@ -64,9 +64,10 @@ export const Sab01: React.FC = () => {
         </Stage>
       </Fast>
       <Fast from={9.2} to={10.9}>
-        <Stage gap={10}>
-          <BigNum at={9.2} value={1948} size={330} from={1930} />
-          <Big at={9.5} text="Akbank kuruldu" size={96} />
+        <Stage gap={14}>
+          <Label at={9.2} text="1948 | SABANCI'NIN İLK BANKASI" size={36} />
+          <Big at={9.25} text="AKBANK" color={C.gold} size={200} />
+          <Big at={9.6} text="kuruldu" size={96} />
         </Stage>
       </Fast>
       <Fast from={10.9} to={12.7}>

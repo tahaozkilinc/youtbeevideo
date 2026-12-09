@@ -101,7 +101,7 @@ export const Appear: React.FC<{
 }> = ({at, children, instant, dy = 60, dimAt, style}) => {
   const f = useCurrentFrame();
   const local = f - sec(at);
-  const p = instant ? 1 : spring({frame: local, fps: FPS, config: {damping: 14, stiffness: 140, mass: 0.8}});
+  const p = instant ? 1 : spring({frame: local, fps: FPS, config: {damping: 30, stiffness: 170, mass: 0.8}});
   const op = instant ? 1 : interpolate(local, [0, 6], [0, 1], clamp);
   const dim = dimAt === undefined ? 1 : interpolate(f - sec(dimAt), [0, 10], [1, 0.3], clamp);
   return <div style={{opacity: op * dim, transform: `translateY(${(1 - p) * dy}px)`, ...style}}>{children}</div>;
@@ -161,7 +161,7 @@ export const BigNum: React.FC<{
   const f = useCurrentFrame();
   const local = f - sec(at);
   const p = interpolate(local, [0, 26], [0, 1], {...clamp, easing: Easing.out(Easing.cubic)});
-  const s = instant ? 1 : spring({frame: local, fps: FPS, config: {damping: 12, stiffness: 120}});
+  const s = instant ? 1 : spring({frame: local, fps: FPS, config: {damping: 28, stiffness: 150}});
   const shown = (from + (value - from) * p).toFixed(decimals).replace('.', ',');
   return (
     <div
